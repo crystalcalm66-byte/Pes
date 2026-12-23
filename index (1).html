@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pakistan Entrepreneur Society | Apply to join</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+:root{--w:#fff;--i:#111;--r:#D62D12;--y:#FFC21A}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--w);color:var(--i);font:500 18px/1.55 Archivo,Arial,sans-serif}
+.in{max-width:1080px;margin:auto;padding:0 22px}
+h1,h2,.mark{font-weight:900;font-stretch:62%;line-height:.92}
+h1{font-size:clamp(68px,15vw,180px);padding:48px 0 28px}
+h2{font-size:clamp(46px,8vw,88px);margin-bottom:28px}
+h3{font-size:23px;font-weight:800;line-height:1.2}
+header{display:flex;justify-content:space-between;align-items:center;padding-top:18px;padding-bottom:18px;border-bottom:3px solid var(--i)}
+.mark{font-size:34px;color:var(--r)}
+a{color:inherit}
+.mark{font-size:52px;color:var(--i);text-decoration:none;letter-spacing:-.01em}
+.mark i{font-style:normal;color:var(--r);display:inline-block}
+header .mark i{animation:drop .9s .2s both}
+.mark:hover i{animation:hop .5s}
+footer .mark{color:var(--w)}
+@keyframes drop{0%{transform:translateY(-30px);opacity:0}55%{transform:none;opacity:1}75%{transform:translateY(-8px)}100%{transform:none}}
+@keyframes hop{50%{transform:translateY(-10px)}}
+.btn{display:inline-block;background:var(--r);color:var(--w);border:0;padding:15px 28px;font:800 18px Archivo,Arial,sans-serif;text-decoration:none;cursor:pointer}
+.btn{background:var(--y);color:var(--i);border:2px solid var(--i);box-shadow:5px 5px 0 var(--i);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--i)}
+.btn:active{transform:translate(5px,5px);box-shadow:none}
+.stage{position:relative;overflow:hidden}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.stage .hero{position:relative;z-index:1;min-height:80vh}
+.hero h1{text-shadow:0 0 18px var(--w),0 0 6px var(--w)}
+#bar{position:fixed;top:0;left:0;height:5px;width:100%;background:var(--y);transform-origin:0 0;transform:scaleX(0);z-index:5}
+.js .flip{opacity:0;transform:perspective(700px) rotateX(-55deg) translateY(30px);transform-origin:top;transition:opacity .6s,transform .7s}
+.js .flip.on{opacity:1;transform:none}
+:focus-visible{outline:3px solid var(--r);outline-offset:3px}
+.lead{max-width:34em;font-size:21px;margin-bottom:28px}
+.hero{padding-bottom:64px}
+.red{background:var(--r);color:var(--w);padding:64px 0}
+ul{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));column-gap:48px}
+li{position:relative;border-top:2px solid rgba(255,255,255,.35);padding:18px 0 26px}
+li::before{content:"";position:absolute;left:0;top:-3px;height:4px;width:100%;background:var(--y);transform-origin:left;transition:transform .8s .25s}
+li h3{transition:transform .25s,color .25s}
+li:hover h3{transform:translateX(10px);color:var(--y)}
+.js li{opacity:0;transform:perspective(800px) translateX(-50px) rotateY(35deg);transition:opacity .6s,transform .7s cubic-bezier(.2,1.3,.4,1)}
+.js li:nth-child(even){transform:perspective(800px) translateX(50px) rotateY(-35deg)}
+.js li::before{transform:scaleX(0)}
+.js li.on{opacity:1;transform:none}
+.js li.on::before{transform:scaleX(1)}
+.red{overflow:hidden}
+li p{margin-top:6px}
+section:not(.red):not(.hero){padding-top:64px;padding-bottom:64px}
+details{border-top:2px solid var(--i);padding:16px 0;max-width:720px}
+summary{font-weight:800;cursor:pointer}
+form{display:grid;gap:20px;max-width:640px}
+label{display:grid;gap:6px;font-weight:700}
+input,select,textarea{width:100%;font:500 17px Archivo,Arial,sans-serif;color:var(--i);background:var(--w);border:2px solid var(--i);border-radius:0;padding:12px}
+textarea{min-height:96px;resize:vertical}
+.check{display:flex;gap:12px;font-weight:500}
+.check input{width:20px;height:20px;flex:none;accent-color:var(--r);margin-top:4px}
+.trap{position:absolute;left:-9999px}
+#msg{font-weight:800}
+footer{background:var(--i);color:var(--w);padding:32px 0}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<header class="in"><a class="mark" href="#" aria-label="PES, back to top">PES<i>.</i></a><a class="btn" href="#apply">Apply to join</a></header>
+<main>
+<div class="stage" id="stage">
+<section class="hero in">
+<h1>Build it<br>with people<br>who mean it.</h1>
+<p class="lead">Pakistan Entrepreneur Society is a new community for the next generation of founders: students, side hustlers and business owners.</p>
+<a class="btn" href="#apply">Apply to join</a>
+</section>
+</div>
+
+<section class="red">
+<div class="in">
+<h2>What you join for</h2>
+<ul>
+<li><h3>A new generation of entrepreneurs</h3><p>Be part of the community from its first days.</p></li>
+<li><h3>Like-minded students</h3><p>Meet people who’d rather build than just talk about it.</p></li>
+<li><h3>Your next co-founder</h3><p>Find someone whose skills fill your gaps.</p></li>
+<li><h3>Other people’s experience</h3><p>Hear what worked, what failed and why.</p></li>
+<li><h3>A startup built together</h3><p>Team up and work on your next idea.</p></li>
+<li><h3>Events</h3><p>Talks, workshops and pitch nights as we grow.</p></li>
+<li><h3>A platform for your skill</h3><p>Show what you can do to people who may need it.</p></li>
+<li><h3>Project feedback</h3><p>Test your next big project before you launch it.</p></li>
+<li><h3>A shot at the executive board</h3><p>Early members have a chance to help lead the society.</p></li>
+<li><h3>Mentors</h3><p>We’re working to connect members with people further ahead.</p></li>
+</ul>
+</div>
+</section>
+
+<section class="in">
+<h2>Before you apply</h2>
+<details><summary>Do I need a startup already?</summary><p>No. An idea or a real wish to build one is enough.</p></details>
+<details><summary>What happens after I apply?</summary><p>We read every application. If you’re accepted, we send you invites to our Discord and WhatsApp group.</p></details>
+<details><summary>Is it free?</summary><p>Joining the community chat is free. A paid tier for events and courses is planned.</p></details>
+</section>
+
+<section class="in" id="apply">
+<h2>Apply to join</h2>
+<form id="f">
+<label>Full name<input name="name" required maxlength="80" autocomplete="name"></label>
+<label>Email<input name="email" type="email" required maxlength="120" autocomplete="email"></label>
+<label>WhatsApp number<input name="whatsapp" type="tel" required maxlength="20" placeholder="03XX XXXXXXX" autocomplete="tel"></label>
+<label>City<input name="city" required maxlength="60"></label>
+<label>You are a
+<select name="role" required><option value="">Choose one</option><option>Student</option><option>First-time founder</option><option>Side hustler</option><option>Business owner</option></select></label>
+<label>What are you building, or what do you want to build?<textarea name="building" required maxlength="1000"></textarea></label>
+<label>Why do you want to join?<textarea name="why" required maxlength="1000"></textarea></label>
+<label>Hours a week you can give
+<select name="hours" required><option value="">Choose one</option><option>1 to 2</option><option>3 to 5</option><option>6 or more</option></select></label>
+<label class="check"><input type="checkbox" required><span>PES may contact me. I know WhatsApp group members can see my number. If I’m under 18, my parent or guardian agrees to me joining.</span></label>
+<input class="trap" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="btn" id="send">Send application</button>
+<p id="msg" role="status"></p>
+</form>
+</section>
+</main>
+<footer><div class="in"><span class="mark">PES<i>.</i></span><br>Pakistan Entrepreneur Society</div></footer>
+
+<script>
+// Paste your two values from Supabase (Project Settings > API Keys).
+// Use the publishable (or anon) key. NEVER the secret or service_role key.
+const SUPABASE_URL = "https://cskqlpbbccnzkyixrcgg.supabase.co";
+const SUPABASE_KEY = "sb_publishable_K4qiwoLfiEQNxMw-JO_77w_zJcftu5d";
+
+const form = document.getElementById("f"), msg = document.getElementById("msg"), btn = document.getElementById("send");
+form.addEventListener("submit", async e => {
+  e.preventDefault();
+  const data = Object.fromEntries(new FormData(form));
+  if (data.website) return;
+  delete data.website;
+  btn.disabled = true;
+  msg.textContent = "Sending…";
+  try {
+    const res = await fetch(SUPABASE_URL + "/rest/v1/applications", {
+      method: "POST",
+      headers: { apikey: SUPABASE_KEY, "Content-Type": "application/json", Prefer: "return=minimal" },
+      body: JSON.stringify(data)
+    });
+    if (res.status === 409) msg.textContent = "This email has already applied.";
+    else if (!res.ok) throw new Error(res.status);
+    else { form.reset(); msg.textContent = "Application sent. We’ll be in touch."; }
+  } catch {
+    msg.textContent = "Your application didn’t send. Check your connection and try again.";
+  }
+  btn.disabled = false;
+});
+</script>
+<script>
+(()=>{
+const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const bar = document.getElementById("bar");
+addEventListener("scroll", () => {
+  const max = document.documentElement.scrollHeight - innerHeight;
+  bar.style.transform = "scaleX(" + (max > 0 ? scrollY / max : 0) + ")";
+}, {passive:true});
+
+if (!calm && "IntersectionObserver" in window) {
+  document.documentElement.classList.add("js");
+  const io = new IntersectionObserver(list => list.forEach(x => {
+    if (x.isIntersecting) { x.target.classList.add("on"); io.unobserve(x.target); }
+  }), {threshold:.15});
+  document.querySelectorAll("h2, li, details").forEach((el, i) => {
+    if (el.tagName === "LI") el.style.transitionDelay = (i % 2 ? .12 : 0) + "s";
+    else el.classList.add("flip");
+    io.observe(el);
+  });
+}
+
+// 3D network: skipped on weak devices and data saver
+const weak = (navigator.deviceMemory || 8) <= 2 || (navigator.hardwareConcurrency || 8) <= 2 || navigator.connection?.saveData;
+if (calm || weak) return;
+const tag = document.createElement("script");
+tag.src = "https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js";
+tag.onload = start;
+document.body.appendChild(tag);
+
+function start() {
+  const stage = document.getElementById("stage");
+  let renderer;
+  try { renderer = new THREE.WebGLRenderer({alpha:true, antialias:false, powerPreference:"low-power"}); }
+  catch { return; }
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 1.5));
+  stage.prepend(renderer.domElement);
+  const scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(50, 1, 1, 100), net = new THREE.Group();
+  cam.position.z = 26;
+  scene.add(net);
+
+  const count = innerWidth < 700 ? 40 : 80, pts = [], links = [];
+  for (let i = 0; i < count; i++)
+    pts.push(new THREE.Vector3(Math.random()-.5, Math.random()-.5, Math.random()-.5).normalize().multiplyScalar(7 + Math.random() * 3));
+  pts.forEach((a, i) => pts.slice(i + 1).forEach(b => { if (a.distanceTo(b) < (count > 50 ? 5 : 7)) links.push(a, b); }));
+  const geo = list => new THREE.BufferGeometry().setFromPoints(list);
+  net.add(new THREE.LineSegments(geo(links), new THREE.LineBasicMaterial({color:0x111111, transparent:true, opacity:.22})));
+  net.add(new THREE.Points(geo(pts), new THREE.PointsMaterial({color:0xD62D12, size:.5})));
+  net.add(new THREE.Points(geo(pts.filter((p, i) => i % 6 === 0)), new THREE.PointsMaterial({color:0xFFC21A, size:1})));
+
+  function size() {
+    const w = stage.clientWidth, h = stage.clientHeight;
+    renderer.setSize(w, h, false);
+    cam.aspect = w / h;
+    cam.updateProjectionMatrix();
+    net.position.x = w > 800 ? 8 : 4;
+  }
+  size();
+  addEventListener("resize", size);
+
+  let mx = 0, my = 0, seen = true, last = 0, frames = 0, slow = 0;
+  addEventListener("pointermove", e => { mx = e.clientX / innerWidth - .5; my = e.clientY / innerHeight - .5; });
+  new IntersectionObserver(x => seen = x[0].isIntersecting).observe(stage);
+
+  function draw(t) {
+    if (seen && !document.hidden) {
+      net.rotation.y = t * .0001 + scrollY * .003 + mx * .5;
+      net.rotation.x = my * .3 + scrollY * .001;
+      cam.position.z = 26 - Math.min(scrollY / 90, 8);
+      renderer.render(scene, cam);
+      // if the device struggles, keep a still picture and stop
+      if (last && frames < 90) { frames++; if (t - last > 45) slow++; }
+      if (slow > 30) return;
+    }
+    last = t;
+    requestAnimationFrame(draw);
+  }
+  requestAnimationFrame(draw);
+}
+})();
+</script>
+</body>
+</html>
